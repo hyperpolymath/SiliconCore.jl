@@ -6,6 +6,7 @@ version = "0.1.1"
 license = "MPL-2.0"
 
 [compat]
+Test = "1"
 julia = "1.10"
 
 [extras]
