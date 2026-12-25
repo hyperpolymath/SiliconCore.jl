@@ -6,11 +6,10 @@
 
 using Test
 
-include(joinpath(@__DIR__, "..", "src", "SiliconCore.jl"))
-using .SiliconCore
+using SiliconCore
 
 # Import internal functions for unit testing (they are not exported)
-import .SiliconCore:
+import SiliconCore:
     _parse_cpuinfo_field, _parse_cpuinfo_flags, _count_physical_cores,
     _parse_cache_size, _extract_features, _default_features,
     _make_minimal_features, _parse_windows_wmi_json, _safe_read_cmd

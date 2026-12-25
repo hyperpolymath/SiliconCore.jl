@@ -4,8 +4,7 @@
 
 using Test
 
-include(joinpath(@__DIR__, "..", "src", "SiliconCore.jl"))
-using .SiliconCore
+using SiliconCore
 
 @testset "E2E Pipeline Tests" begin
 

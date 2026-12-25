@@ -4,9 +4,8 @@
 
 using Test
 
-include(joinpath(@__DIR__, "..", "src", "SiliconCore.jl"))
-using .SiliconCore
-import .SiliconCore: _parse_cache_size, _extract_features, _make_minimal_features
+using SiliconCore
+import SiliconCore: _parse_cache_size, _extract_features, _make_minimal_features
 
 @testset "Property-Based Tests" begin
 
