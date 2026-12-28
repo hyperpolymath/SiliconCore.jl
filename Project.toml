@@ -2,7 +2,7 @@
 name = "SiliconCore"
 uuid = "01a11d29-d88c-832a-9ded-976af4b7dc75"
 authors = ["Jonathan D.A. Jewell <j.d.a.jewell@open.ac.uk>"]
-version = "0.1.1"
+version = "0.1.2"
 license = "MPL-2.0"
 
 [compat]
