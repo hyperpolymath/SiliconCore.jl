@@ -1,0 +1,6 @@
+= Changelog
+
+== 0.1.2
+
+* The tests now load the installed package, which fixes them on Julia 1.13.
+* Added a compat bound for `Test`. The package source is unchanged.
